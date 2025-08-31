@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  font-weight: 400;
+  height: 100vh;
+  background-size: cover;
+  display: flex;
+}
+ul li {
+  list-style: none;
+}
+h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+  font-weight: normal;
+}
+h3 {
+  font-weight: normal;
+}
+.chat_lateral {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  background-color: #fff;
+}
+.chat_header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0 50px 8px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 15px;
+}
+.chat_header img {
+  flex: 0 0 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+i {
+  display: flex;
+  justify-content: flex-start;
+  margin-left: 50px;
+  gap: 8px;
+  font-size: 24px;
+}
+.inf_usuario {
+  display: flex;
+  flex-direction: column;
+}
+.inf_usuario small {
+  font-size: 10px;
+  color: #bec1bb;
+}
+.menu_hamburguesa {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 20px;
+  height: 14px;
+}
+.menu_hamburguesa span {
+  display: block;
+  height: 3px;
+  border-radius: 2px;
+  background: #a9a8a2;
+  border-radius: 2px;
+}
+.contenido {
+  color: #444749;
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+.nuevo_chat {
+  width: 180px;
+  height: 40px;
+  background-color: #a491d2;
+  color: #ffffff;
+  border: none;
+  display: block;
+  margin: 5px auto;
+  font-size: 16px;
+}
+.nuevo_chat:hover {
+  background-color: #cdc3e6;
+}
+.nuevo_chat:focus {
+  outline: 1px solid #bec1bb;
+}
+.chat {
+  margin-top: 25px;
+  padding: 0;
+  overflow: auto;
+}
+.chat p {
+  color: #444749;
+  font-size: 1rem;
+}
+.mensajes {
+  display: flex;
+  gap: 10px;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+  margin: 8px 0 0 8px;
+}
+.mensajes p {
+  color: #1b1f21;
+}
+.mensajes img {
+  flex: 0 0 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 6px;
+}
+.seccion_principal {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background-color: #e8ebe4;
+}
+.seccion_principal img {
+  max-width: 200px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+.seccion_principal p {
+  font-size: 1rem;
+  color: #828485;
+}
+.seccion_principal strong {
+  color: #1b1f21;
+}
+@media (max-width: 768px) {
+  .seccion_principal {
+    display: none;
+  }
+}
